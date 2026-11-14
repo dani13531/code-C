@@ -6,11 +6,5 @@ a.out
 4
 5
 
-# Python cache & virtual environments
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-
 # Editor settings
 .vscode/
