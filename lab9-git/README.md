@@ -56,3 +56,31 @@
 Переключение на ветку main-9, создание и коммит файла file2.txt, возврат на mybranch и запуск сравнения веток git diff mybranch main-9
 
 ## Оценка 4
+
+![alt text](image-14.png)
+
+
+git diff --staged пустой, так как изменения ещё не добавлены в индекс 
+
+![alt text](image-15.png)
+
+git staged теперь пустой (только README, в который добавляются снимки экрана)
+
+![alt text](image-16.png)
+
+git diff --staged показывает добавленную функцию main(), так как теперь она находится в индексе и сравнивается с последним коммитом.
+
+![alt text](image-17.png)
+
+git diff показывает удаление числа 2
+
+git diff --staged по-прежнему показывает добавление main() с массивом {4, 2, 0} (разница между индексом и коммитом).
+
+![alt text](image-18.png)
+
+sort.c отображается дважды: зелёным в Changes to be committed и красным в Changes not staged for commit.
+
+![alt text](image-19.png)
+
+sort.c теперь отображается только один раз (красным) в секции Changes not staged for commit — все правки вернулись в рабочую директорию.
+
