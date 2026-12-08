@@ -84,3 +84,17 @@ sort.c отображается дважды: зелёным в Changes to be co
 
 sort.c теперь отображается только один раз (красным) в секции Changes not staged for commit — все правки вернулись в рабочую директорию.
 
+![alt text](image-20.png)
+
+В верхней строчке журнала появился новый коммит
+
+![alt text](image-21.png)
+
+cat вывел код с новой строкой printf, а git status показал modified: sort.c красным цветом.
+
+![alt text](image-22.png)
+
+![alt text](image-23.png)
+
+git restore откатил файл к последнему коммиту: строка printf("hello git\n"); исчезла, остался только README
+
