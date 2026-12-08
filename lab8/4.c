@@ -10,19 +10,20 @@
 
 // Выделение памяти
 char** create_grid(int rows, int cols) {
-    char** grid = (char**)malloc(rows * sizeof(char*)); // Выделение памяти на строки
+    char** grid = malloc(rows * sizeof(char*)); // Выделение памяти на строки
     for (int i = 0; i < rows; i++) {  // Проход по строкам
-        grid[i] = (char*)malloc(cols * sizeof(char));   // Выделение памяти под ячейки каждой строки
+        grid[i] = malloc(cols * sizeof(char));   // Выделение памяти под ячейки каждой строки
     }
     return grid; // Указатель на созданный массив
 }
 
 // Освобождение памяти
 void free_grid(char** grid, int rows) {
+        free(grid); // Освобождаем память массива указателей
+
     for (int i = 0; i < rows; i++) { // Проход по строкам
         free(grid[i]); // Освобождаем память строк
     }
-    free(grid); // Освобождаем память массива указателей
 }
 
 int main() {
