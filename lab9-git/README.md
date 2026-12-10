@@ -112,7 +112,7 @@ git restore откатил файл к последнему коммиту: ст
 
 Звёздочкой * отмечена активная ветка feature/uppercase.
 
-Граф показывает, что HEAD -> feature/uppercase ушла на один коммит вперёд по прямой линии от основной ветки (main-9 / master).
+Граф показывает, что HEAD -> feature/uppercase ушла вперёд по прямой линии от основной ветки (main-9 / master).
 
 ![alt text](image-29.png)
 
@@ -121,4 +121,8 @@ git restore откатил файл к последнему коммиту: ст
 git diff покажет замену -hello на +HELLO.
 
 • Произойдёт перемотка вперёд (Fast-forward), и после слияния cat greeting.txt выведет HELLO.
+
+![alt text](image-31.png)
+
+Ветка feature/uppercase исчезла, а на графе видно слияние ветки mybranch в основную ветку.
 
