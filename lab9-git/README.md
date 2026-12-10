@@ -98,3 +98,7 @@ cat вывел код с новой строкой printf, а git status пок�
 
 git restore откатил файл к последнему коммиту: строка printf("hello git\n"); исчезла, остался только README
 
+## Ветки и Fast-Forward слияние
+
+![alt text](image-24.png)
+
