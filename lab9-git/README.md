@@ -114,3 +114,11 @@ git restore откатил файл к последнему коммиту: ст
 
 Граф показывает, что HEAD -> feature/uppercase ушла на один коммит вперёд по прямой линии от основной ветки (main-9 / master).
 
+![alt text](image-29.png)
+
+![alt text](image-30.png)
+
+git diff покажет замену -hello на +HELLO.
+
+• Произойдёт перемотка вперёд (Fast-forward), и после слияния cat greeting.txt выведет HELLO.
+
