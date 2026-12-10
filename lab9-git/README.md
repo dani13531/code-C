@@ -102,3 +102,15 @@ git restore откатил файл к последнему коммиту: ст
 
 ![alt text](image-24.png)
 
+![alt text](image-25.png)
+
+![alt text](image-26.png)
+
+![alt text](image-27.png)
+
+![alt text](image-28.png)
+
+Звёздочкой * отмечена активная ветка feature/uppercase.
+
+Граф показывает, что HEAD -> feature/uppercase ушла на один коммит вперёд по прямой линии от основной ветки (main-9 / master).
+
