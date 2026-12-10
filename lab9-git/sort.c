@@ -14,3 +14,17 @@ void bubble_sort(int arr[], size_t n) {
         if (!swapped) break;
     }
 }
+
+int main(void) {
+    int a[] = {2, 0};
+    size_t n = sizeof(a) / sizeof(a[0]);
+
+    bubble_sort(a, n);
+
+    for (size_t i = 0; i < n; i++) {
+        printf("%d ", a[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
